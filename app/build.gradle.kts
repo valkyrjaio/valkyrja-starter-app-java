@@ -40,24 +40,24 @@ tasks.jar {
 val sindri by configurations.creating
 
 dependencies {
-    sindri("io.valkyrja:sindri:26.5.7")
-    sindri("io.valkyrja:valkyrja:26.12.8:sources")
+    sindri("io.valkyrja:sindri:26.5.10")
+    sindri("io.valkyrja:valkyrja:26.13.2:sources")
 
     // Runtime SDKs for the worker entry points (app.http.{Jetty,Netty,Tomcat}App).
     // The framework declares these compileOnly — the "optional adapter" philosophy — so each
     // consumer pulls only the runtime it actually uses. The JDK-backed app.http.App (ExchangeHttp)
     // needs none of them.
-    implementation("org.eclipse.jetty:jetty-server:12.1.15")
+    implementation("org.eclipse.jetty:jetty-server:12.1.16")
     implementation("io.netty:netty-codec-http:4.2.21.Final")
     implementation("org.apache.tomcat.embed:tomcat-embed-core:11.0.29")
 
     // gRPC transports for the gRPC worker entry points (app.grpc.{Jetty,Netty,Tomcat}App). The
     // framework keeps io.grpc compileOnly, so the application supplies the transport it uses;
     // the servlet transport also needs Jetty's ee10 servlet layer.
-    implementation("io.grpc:grpc-api:1.85.1")
-    implementation("io.grpc:grpc-servlet-jakarta:1.85.1")
-    implementation("io.grpc:grpc-netty-shaded:1.85.1")
-    implementation("org.eclipse.jetty.ee10:jetty-ee10-servlet:12.1.15")
+    implementation("io.grpc:grpc-api:1.86.0")
+    implementation("io.grpc:grpc-servlet-jakarta:1.86.0")
+    implementation("io.grpc:grpc-netty-shaded:1.86.0")
+    implementation("org.eclipse.jetty.ee10:jetty-ee10-servlet:12.1.16")
 }
 
 val sindriConfigs =
