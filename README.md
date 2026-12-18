@@ -154,8 +154,9 @@ See each integration's README for setup instructions specific to that runtime.
 Documentation
 -------------
 
-Full Valkyrja documentation lives in the [framework repository][docs url] and
-is baked into the source tree so you can browse it offline.
+Full Valkyrja documentation lives in the [framework repository][docs url] and is
+baked into the source tree so you can browse it offline. Read the Valkyrja
+documentation online at [docs.valkyrja.io][docs site url].
 
 For starter-specific questions, open an issue on this repository. For
 framework questions, open an issue on the
@@ -181,6 +182,7 @@ under the [MIT license][MIT license url]. See [`LICENSE.md`](./LICENSE.md).
 [jetty url]: https://github.com/valkyrjaio/jetty
 [netty url]: https://github.com/valkyrjaio/netty
 [docs url]: https://github.com/valkyrjaio/valkyrja-java/tree/26.x/src/main/java/io/valkyrja/README.md
+[docs site url]: https://docs.valkyrja.io
 [http docs url]: https://github.com/valkyrjaio/valkyrja-java/tree/26.x/src/main/java/io/valkyrja/http
 [cli docs url]: https://github.com/valkyrjaio/valkyrja-java/tree/26.x/src/main/java/io/valkyrja/cli
 [container docs url]: https://github.com/valkyrjaio/valkyrja-java/tree/26.x/src/main/java/io/valkyrja/container
