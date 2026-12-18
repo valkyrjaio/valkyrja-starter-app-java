@@ -52,34 +52,34 @@ dependencies {
 
     // Runtime SDKs for the worker entry points (app.http.{Jetty,Netty,Tomcat}App).
     // The framework declares them compileOnly, so the app supplies them.
-    implementation("org.eclipse.jetty:jetty-server:12.1.15")
-    implementation("io.netty:netty-codec-http:4.2.21.Final")
-    implementation("org.apache.tomcat.embed:tomcat-embed-core:11.0.29")
+    implementation("org.eclipse.jetty:jetty-server:12.1.16")
+    implementation("io.netty:netty-codec-http:4.2.22.Final")
+    implementation("org.apache.tomcat.embed:tomcat-embed-core:11.0.30")
 
     // gRPC transports for the gRPC worker entry points (app.grpc.{Jetty,Netty,Tomcat}App). The
     // framework keeps io.grpc compileOnly, so the application supplies the transport it uses;
     // the servlet transport also needs Jetty's ee10 servlet layer.
-    implementation("io.grpc:grpc-api:1.85.1")
-    implementation("io.grpc:grpc-servlet-jakarta:1.85.1")
-    implementation("io.grpc:grpc-netty-shaded:1.85.1")
-    implementation("org.eclipse.jetty.ee10:jetty-ee10-servlet:12.1.15")
+    implementation("io.grpc:grpc-api:1.86.0")
+    implementation("io.grpc:grpc-servlet-jakarta:1.86.0")
+    implementation("io.grpc:grpc-netty-shaded:1.86.0")
+    implementation("org.eclipse.jetty.ee10:jetty-ee10-servlet:12.1.16")
     compileOnly("org.jspecify:jspecify:1.0.1")
-    errorprone("com.google.errorprone:error_prone_core:2.53.0")
+    errorprone("com.google.errorprone:error_prone_core:2.54.0")
     errorprone("com.uber.nullaway:nullaway:0.14.4")
 
     // Mirrors the JUnit build's test classpath — needed only so the tests compile here.
     testImplementation("io.valkyrja:valkyrja:26.13.9")
     testImplementation("org.junit.jupiter:junit-jupiter:6.1.3")
-    testImplementation("org.mockito:mockito-core:5.24.0")
-    testImplementation("org.mockito:mockito-junit-jupiter:5.24.0")
+    testImplementation("org.mockito:mockito-core:5.25.0")
+    testImplementation("org.mockito:mockito-junit-jupiter:5.25.0")
     testImplementation("org.jspecify:jspecify:1.0.1")
-    testImplementation("io.grpc:grpc-api:1.85.1")
-    testImplementation("io.grpc:grpc-servlet-jakarta:1.85.1")
-    testImplementation("io.grpc:grpc-netty-shaded:1.85.1")
-    testImplementation("org.eclipse.jetty:jetty-server:12.1.15")
-    testImplementation("org.eclipse.jetty.ee10:jetty-ee10-servlet:12.1.15")
-    testImplementation("io.netty:netty-codec-http:4.2.21.Final")
-    testImplementation("org.apache.tomcat.embed:tomcat-embed-core:11.0.29")
+    testImplementation("io.grpc:grpc-api:1.86.0")
+    testImplementation("io.grpc:grpc-servlet-jakarta:1.86.0")
+    testImplementation("io.grpc:grpc-netty-shaded:1.86.0")
+    testImplementation("org.eclipse.jetty:jetty-server:12.1.16")
+    testImplementation("org.eclipse.jetty.ee10:jetty-ee10-servlet:12.1.16")
+    testImplementation("io.netty:netty-codec-http:4.2.22.Final")
+    testImplementation("org.apache.tomcat.embed:tomcat-embed-core:11.0.30")
 }
 
 fun isNonStable(version: String): Boolean {
