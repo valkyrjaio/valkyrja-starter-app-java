@@ -63,9 +63,7 @@ public class RoutingPermutationsController extends Controller {
     /** An alphabetic parameter. */
     @Route(path = "/permutations/alpha/{value}", name = "permutations.alpha")
     @Parameter(name = "value", regex = Regex.ALPHA)
-    @Handler(
-            handlerClass = HttpRouteProvider.class,
-            handlerMethod = "permutationsAlphaHandler")
+    @Handler(handlerClass = HttpRouteProvider.class, handlerMethod = "permutationsAlphaHandler")
     public TextResponseContract alpha(String value) {
         return text(value);
     }
@@ -93,9 +91,7 @@ public class RoutingPermutationsController extends Controller {
     /** An alphanumeric parameter. */
     @Route(path = "/permutations/alpha-num/{value}", name = "permutations.alphaNum")
     @Parameter(name = "value", regex = Regex.ALPHA_NUM)
-    @Handler(
-            handlerClass = HttpRouteProvider.class,
-            handlerMethod = "permutationsAlphaNumHandler")
+    @Handler(handlerClass = HttpRouteProvider.class, handlerMethod = "permutationsAlphaNumHandler")
     public TextResponseContract alphaNum(String value) {
         return text(value);
     }
@@ -147,9 +143,7 @@ public class RoutingPermutationsController extends Controller {
     /** An optional parameter, which the route still matches when it is absent. */
     @Route(path = "/permutations/optional/{value?}", name = "permutations.optional")
     @Parameter(name = "value", regex = Regex.ALPHA, isOptional = true)
-    @Handler(
-            handlerClass = HttpRouteProvider.class,
-            handlerMethod = "permutationsOptionalHandler")
+    @Handler(handlerClass = HttpRouteProvider.class, handlerMethod = "permutationsOptionalHandler")
     public TextResponseContract optional(String value) {
         return text(value.isEmpty() ? "absent" : value);
     }
@@ -158,9 +152,7 @@ public class RoutingPermutationsController extends Controller {
     @Route(path = "/permutations/multi/{first}/{second}", name = "permutations.multi")
     @Parameter(name = "first", regex = Regex.NUM)
     @Parameter(name = "second", regex = Regex.ALPHA)
-    @Handler(
-            handlerClass = HttpRouteProvider.class,
-            handlerMethod = "permutationsMultiHandler")
+    @Handler(handlerClass = HttpRouteProvider.class, handlerMethod = "permutationsMultiHandler")
     public TextResponseContract multi(String first, String second) {
         return text(first + "-" + second);
     }
@@ -177,9 +169,7 @@ public class RoutingPermutationsController extends Controller {
 
     /** A route with no parameters at all. */
     @Route(path = "/permutations/static", name = "permutations.static")
-    @Handler(
-            handlerClass = HttpRouteProvider.class,
-            handlerMethod = "permutationsStaticHandler")
+    @Handler(handlerClass = HttpRouteProvider.class, handlerMethod = "permutationsStaticHandler")
     public TextResponseContract staticRoute() {
         return text("static");
     }
@@ -199,9 +189,7 @@ public class RoutingPermutationsController extends Controller {
             path = "/permutations/any-method",
             name = "permutations.anyMethod",
             requestMethods = {RequestMethod.ANY})
-    @Handler(
-            handlerClass = HttpRouteProvider.class,
-            handlerMethod = "permutationsAnyMethodHandler")
+    @Handler(handlerClass = HttpRouteProvider.class, handlerMethod = "permutationsAnyMethodHandler")
     public TextResponseContract anyMethod() {
         return text("any-method");
     }

@@ -94,9 +94,7 @@ public class RoutingPermutationsCommand extends Controller {
 
     /** An optional option that takes no value at all — a flag. */
     @Route(name = "permutations:option-none", description = "A flag option")
-    @Handler(
-            handlerClass = CliRouteProvider.class,
-            handlerMethod = "permutationsOptionNoneHandler")
+    @Handler(handlerClass = CliRouteProvider.class, handlerMethod = "permutationsOptionNoneHandler")
     @OptionParameter(
             name = "flag",
             description = "An optional valueless flag option",
