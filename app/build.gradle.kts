@@ -40,8 +40,8 @@ tasks.jar {
 val sindri by configurations.creating
 
 dependencies {
-    sindri("io.valkyrja:sindri:26.6.3")
-    sindri("io.valkyrja:valkyrja:26.13.9:sources")
+    sindri("io.valkyrja:sindri:26.6.4")
+    sindri("io.valkyrja:valkyrja:26.14.1:sources")
 
     // Runtime SDKs for the worker entry points (app.http.{Jetty,Netty,Tomcat}App).
     // The framework declares these compileOnly — the "optional adapter" philosophy — so each
